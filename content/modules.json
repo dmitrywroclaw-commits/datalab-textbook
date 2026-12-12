@@ -36,11 +36,12 @@
   {
     "id": "orders-project",
     "title": "Сквозной проект · Python",
-    "description": "Загрузка заказов из API, обработка сбоев и тесты.",
+    "description": "Заказы из API, обработка сбоев, тесты и витрина Parquet на PySpark.",
     "chapters": [
       "orders-api",
       "orders-retries",
-      "orders-tests"
+      "orders-tests",
+      "orders-spark"
     ]
   }
 ]
