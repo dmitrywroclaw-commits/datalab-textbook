@@ -36,12 +36,13 @@
   {
     "id": "orders-project",
     "title": "Сквозной проект · Python",
-    "description": "Заказы из API, обработка сбоев, тесты и витрина Parquet на PySpark.",
+    "description": "Заказы из API, тесты, витрина Parquet на PySpark и оркестрация в Airflow.",
     "chapters": [
       "orders-api",
       "orders-retries",
       "orders-tests",
-      "orders-spark"
+      "orders-spark",
+      "orders-airflow"
     ]
   }
 ]
