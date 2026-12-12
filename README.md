@@ -1,2 +1,24 @@
-# datalab-textbook
-DataLab — учебник по Python и PySpark для работы с данными
+# DataLab · онлайн-учебник
+
+Мобильный учебник по Python и PySpark для работы с данными. Главы включают вводную, код с пошаговым разбором, таблицы, типичные ошибки и вопросы с ответами.
+
+## Как обновить главу
+
+1. Откройте нужный файл в [content](content/) на GitHub и нажмите **Edit this file**. Например, заголовок и вводная к главе про HTTP API находятся в [orders-api.json](content/orders-api.json).
+2. Отредактируйте текст и сохраните изменение в основной ветке. Порядок глав и названия разделов заданы в [modules.json](content/modules.json).
+3. GitHub Actions соберёт и опубликует сайт. Состояние видно в разделе **Actions → Publish DataLab textbook**, адрес опубликованной версии — в **Settings → Pages**.
+
+При первоначальной настройке выберите **Settings → Pages → Source → GitHub Actions**. [Инструкция GitHub](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
+## Чтение на телефоне
+
+Откройте адрес сайта в браузере телефона. Если браузер предлагает установить сайт, добавьте его на главный экран. После первой полной загрузки главы сохраняются для чтения без сети. Кнопка «Продолжить чтение» возвращает к последней открытой главе на этом устройстве.
+
+## Локальная сборка
+
+Из папки учебника запустите команды и откройте [локальный предпросмотр](http://127.0.0.1:8766/).
+
++```powershell
+python build.py
+python -m http.server 8766 --bind 127.0.0.1 --directory dist
+```

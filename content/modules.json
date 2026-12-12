@@ -1,0 +1,46 @@
+[
+  {
+    "id": "python",
+    "title": "Python для данных",
+    "description": "Типы, форматы, батчи и надёжный ETL.",
+    "chapters": [
+      "records",
+      "formats",
+      "schema",
+      "batches",
+      "repeat"
+    ]
+  },
+  {
+    "id": "spark",
+    "title": "Обработка в PySpark",
+    "description": "DataFrame API, join, окна и план запроса.",
+    "chapters": [
+      "dataframes",
+      "grouping",
+      "joins",
+      "windows",
+      "plans"
+    ]
+  },
+  {
+    "id": "pipeline",
+    "title": "Пайплайны",
+    "description": "Итоговая витрина и переход к Airflow и Kafka.",
+    "chapters": [
+      "mart",
+      "mart-spark",
+      "stream"
+    ]
+  },
+  {
+    "id": "orders-project",
+    "title": "Сквозной проект · Python",
+    "description": "Загрузка заказов из API, обработка сбоев и тесты.",
+    "chapters": [
+      "orders-api",
+      "orders-retries",
+      "orders-tests"
+    ]
+  }
+]
